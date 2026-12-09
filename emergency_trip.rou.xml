@@ -1,0 +1,30 @@
+<routes>
+
+    <!-- Professional Ambulance Vehicle Type -->
+    <vType id="ambulance"
+           vClass="emergency"
+           guiShape="emergency"
+           length="6.5"
+           width="2.2"
+           height="2.8"
+           accel="4.5"
+           decel="6.0"
+           sigma="0"
+           maxSpeed="28"
+           minGap="1.5"
+           color="255,255,255"
+           speedFactor="1.5"
+           speedDev="0"
+           lcStrategic="100"
+           lcCooperative="1.0"
+           lcSpeedGain="100"
+           lcKeepRight="0"/>
+
+    <!-- Ambulance trip: Madiwala area to St. John's corridor -->
+    <trip id="ambulance1"
+          type="ambulance"
+          depart="200"
+          from="328835371#0"
+          to="1110164312#0"/>
+
+</routes>

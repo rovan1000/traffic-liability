@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<polygonTypes>
+    <!-- Buildings -->
+    <polygonType id="building" name="building" color="180,154,120,180" fill="1" layer="-1.00"/>
+    <polygonType id="building.hospital" name="hospital" color="220,80,80,200" fill="1" layer="-0.90"/>
+    <polygonType id="building.commercial" name="commercial" color="160,140,120,180" fill="1" layer="-1.00"/>
+    <polygonType id="building.residential" name="residential" color="190,170,150,180" fill="1" layer="-1.00"/>
+    <polygonType id="building.retail" name="retail" color="170,150,130,180" fill="1" layer="-1.00"/>
+    <polygonType id="building.industrial" name="industrial" color="140,130,120,180" fill="1" layer="-1.00"/>
+    <polygonType id="building.yes" name="building" color="180,154,120,180" fill="1" layer="-1.00"/>
+    <polygonType id="building.apartments" name="apartments" color="185,165,145,180" fill="1" layer="-1.00"/>
+    <polygonType id="building.school" name="school" color="200,180,100,180" fill="1" layer="-0.95"/>
+    <polygonType id="building.college" name="college" color="200,180,100,180" fill="1" layer="-0.95"/>
+    <polygonType id="building.church" name="church" color="160,120,180,180" fill="1" layer="-0.90"/>
+    <polygonType id="building.temple" name="temple" color="200,160,60,180" fill="1" layer="-0.90"/>
+    <polygonType id="building.mosque" name="mosque" color="100,180,120,180" fill="1" layer="-0.90"/>
+
+    <!-- Landuse -->
+    <polygonType id="landuse.residential" name="residential area" color="200,200,160,100" fill="1" layer="-3.00"/>
+    <polygonType id="landuse.commercial" name="commercial area" color="200,180,180,100" fill="1" layer="-3.00"/>
+    <polygonType id="landuse.industrial" name="industrial area" color="180,180,180,100" fill="1" layer="-3.00"/>
+    <polygonType id="landuse.retail" name="retail area" color="220,200,180,100" fill="1" layer="-3.00"/>
+    <polygonType id="landuse.grass" name="grass" color="100,200,100,120" fill="1" layer="-3.00"/>
+    <polygonType id="landuse.forest" name="forest" color="60,140,60,120" fill="1" layer="-3.00"/>
+
+    <!-- Natural -->
+    <polygonType id="natural.water" name="water" color="100,140,210,180" fill="1" layer="-2.00"/>
+    <polygonType id="natural.tree_row" name="tree row" color="60,160,60,150" fill="0" layer="-2.00"/>
+    <polygonType id="natural.scrub" name="scrub" color="140,180,100,120" fill="1" layer="-2.50"/>
+
+    <!-- Leisure -->
+    <polygonType id="leisure.park" name="park" color="100,200,100,140" fill="1" layer="-2.50"/>
+    <polygonType id="leisure.garden" name="garden" color="120,210,120,140" fill="1" layer="-2.50"/>
+    <polygonType id="leisure.pitch" name="sports pitch" color="140,200,140,140" fill="1" layer="-2.50"/>
+    <polygonType id="leisure.playground" name="playground" color="200,200,140,140" fill="1" layer="-2.50"/>
+
+    <!-- Amenity -->
+    <polygonType id="amenity.parking" name="parking" color="160,160,160,120" fill="1" layer="-1.50"/>
+    <polygonType id="amenity.hospital" name="hospital grounds" color="220,100,100,150" fill="1" layer="-1.20"/>
+    <polygonType id="amenity.school" name="school grounds" color="200,180,100,140" fill="1" layer="-1.20"/>
+    <polygonType id="amenity.place_of_worship" name="place of worship" color="180,160,200,140" fill="1" layer="-1.20"/>
+
+    <!-- Barriers and walls -->
+    <polygonType id="barrier.wall" name="wall" color="120,120,120,200" fill="0" layer="-0.50"/>
+    <polygonType id="barrier.fence" name="fence" color="140,140,100,150" fill="0" layer="-0.50"/>
+</polygonTypes>

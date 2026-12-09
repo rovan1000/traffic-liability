@@ -1,0 +1,226 @@
+
+
+# 📘 Project Context Document
+
+## Project Title
+
+**Congestion-Aware Emergency Vehicle Priority System Using SUMO Simulation (Madiwala Junction – St. John’s Hospital Corridor, Bengaluru)**
+
+---
+
+# 1️⃣ Project Overview
+
+This MSc project focuses on designing and simulating an **Emergency Vehicle Priority System (EVPS)** using SUMO (Simulation of Urban Mobility).
+
+The case study corridor is:
+
+* **Madiwala Junction, Bengaluru**
+* **St. John’s Medical College Hospital, Bengaluru**
+
+The goal is:
+
+> To reduce ambulance travel time while preventing secondary congestion collapse at signalized intersections.
+
+---
+
+# 2️⃣ Current Status of Simulation
+
+## ✅ Road Network
+
+* Source: OpenStreetMap (OSM)
+* Converted using:
+
+  ```
+  netconvert --osm-files map.osm -o madiwala.net.xml
+  ```
+* File: `madiwala.net.xml`
+* Contains real geometry of Madiwala junction and surrounding corridor.
+
+---
+
+## ✅ Traffic Generation
+
+* Generated using `randomTrips.py`
+* Routed using `duarouter`
+* Files:
+
+  * `traffic_routed.rou.xml`
+  * (optionally) `bikes_routed.rou.xml`
+  * (optionally) `buses_routed.rou.xml`
+
+Traffic represents mixed urban Indian conditions.
+
+---
+
+## ✅ Emergency Vehicle
+
+* Defined in `emergency_trip.rou.xml`
+* Converted to route using:
+
+  ```
+  duarouter -n madiwala.net.xml -r emergency_trip.rou.xml -o emergency.rou.xml
+  ```
+* Ambulance ID: `ambulance1`
+* Depart time: configurable (e.g., 10s for testing, 100s+ for experiments)
+* Visual properties:
+
+  * color="255,0,0"
+  * guiShape="emergency"
+  * vClass="passenger" (used to avoid OSM edge restrictions)
+
+Ambulance is confirmed to be spawning and visible in simulation.
+
+---
+
+# 3️⃣ Signal Control Logic (Non-ML Version)
+
+Two control approaches implemented:
+
+### 1. Full Preemption
+
+All signals forced green when ambulance is detected.
+
+### 2. Congestion-Aware Ethical Priority
+
+Uses threshold-based rule:
+
+```
+CR = (local queue length) / (max capacity)
+```
+
+Decision:
+
+* CR < 0.6 → Full priority
+* 0.6 ≤ CR < 0.85 → Extend green
+* CR ≥ 0.85 → No priority (avoid collapse)
+
+Congestion data collected using:
+
+```
+traci.lane.getLastStepHaltingNumber()
+traci.lane.getLastStepMeanSpeed()
+traci.lane.getLastStepOccupancy()
+```
+
+Ambulance detection based on:
+
+```
+distance to junction < detection radius
+```
+
+---
+
+# 4️⃣ IoT Representation (Simulated)
+
+Physical IoT devices are not used. Instead:
+
+| Real World     | Simulation Equivalent       |
+| -------------- | --------------------------- |
+| Loop detectors | SUMO lane halting numbers   |
+| CCTV AI        | Lane occupancy + mean speed |
+| GPS ambulance  | traci.vehicle.getPosition() |
+| RSU            | TraCI interface             |
+
+Thus, system simulates a sensor-driven smart traffic environment.
+
+---
+
+# 5️⃣ Dataset Used
+
+This is a **simulation-based experimental project**, not a historical ML dataset project.
+
+### Dataset components:
+
+1. OpenStreetMap geospatial data
+2. SUMO-generated traffic demand
+3. Simulation-generated performance logs (queue, delay, travel time)
+
+Optional ML dataset:
+
+* Generated from simulation as CSV (`ml_dataset.csv`)
+
+No Kaggle dataset currently integrated.
+
+---
+
+# 6️⃣ Simulation Architecture
+
+```
+OpenStreetMap → netconvert → SUMO network
+Traffic generation → duarouter → Routed traffic
+Emergency trip → duarouter → Routed ambulance
+SUMO GUI → TraCI controller → Signal decision logic
+Performance logging → CSV
+```
+
+---
+
+# 7️⃣ Current Project Goal
+
+Focus has shifted back to **strong, realistic simulation** before reintroducing ML.
+
+Objectives now:
+
+* Stable 3600s simulation
+* Mixed vehicle types (cars, bikes, buses)
+* Realistic traffic density
+* Proper ambulance insertion
+* Signal behavior mimicking real Madiwala
+* Measurable performance comparison
+
+---
+
+# 8️⃣ Future Enhancements (Planned)
+
+* Lane-level yielding behavior for vehicles near ambulance
+* BMTC bus route definition
+* Realistic signal phase reconfiguration
+* Hospital POI visualization
+* Corridor-based performance comparison
+* Optional ML reintroduction later
+
+---
+
+# 9️⃣ Technical Environment
+
+* OS: Windows
+* Python: 3.14
+* SUMO: Installed locally
+* Control via TraCI
+* Route computation via duarouter
+* GUI used for visualization
+
+---
+
+# 🔟 Key Problems Previously Faced (Resolved)
+
+* Ambulance not appearing → route not generated via duarouter
+* Vehicle not allowed on edge → vClass changed to passenger
+* Simulation stopping at 2s → unrouted traffic file
+* OSM edge direction mismatch
+* SUMO path / environment issues in Windows CMD
+
+All currently resolved.
+
+---
+
+# 1️⃣1️⃣ Core Research Question
+
+> Can emergency vehicle priority be optimized without causing secondary congestion collapse in dense urban intersections?
+
+---
+
+# 1️⃣2️⃣ Current Working State
+
+✔ Real Madiwala network loaded
+✔ Traffic flowing
+✔ Ambulance spawning
+✔ Signal logic working
+✔ Simulation stable
+
+Now focusing on realism improvements.
+
+---
+
+# END OF CONTEXT DOCUMENT
+

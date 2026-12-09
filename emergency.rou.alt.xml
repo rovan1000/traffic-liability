@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-03-03T21:51:51.143540+05:30 by Eclipse SUMO duarouter 1.26.0
+<duarouterConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/duarouterConfiguration.xsd">
+
+    <input>
+        <net-file value="madiwala.net.xml"/>
+        <route-files value="emergency_trip.rou.xml"/>
+    </input>
+
+    <output>
+        <output-file value="emergency.rou.xml"/>
+    </output>
+
+    <report>
+        <ignore-errors value="true"/>
+    </report>
+
+</duarouterConfiguration>
+-->
+
+<routes xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/routes_file.xsd">
+    <vType id="ambulance" length="6.50" minGap="1.50" maxSpeed="28.00" speedFactor="normc(1.50,0.00)" vClass="emergency" guiShape="emergency" width="2.20" height="2.80" color="white" lcStrategic="100" lcCooperative="1.0" lcSpeedGain="100" lcKeepRight="0" accel="4.5" decel="6.0" sigma="0"/>
+    <vehicle id="ambulance1" type="ambulance" depart="200.00">
+        <routeDistribution last="0">
+            <route cost="14.80" probability="1.00000000" edges="328835371#0 328835371#1 328835371#2 1031526547#0 1031526547#1 1110164312#0"/>
+        </routeDistribution>
+    </vehicle>
+</routes>

@@ -1,0 +1,16 @@
+import traci
+
+traci.start(["sumo-gui", "-c", "your_config.sumocfg"])
+
+tracked = False
+
+while traci.simulation.getMinExpectedNumber() > 0:
+    traci.simulationStep()
+
+    if not tracked:
+        if "vehicleambulance1" in traci.vehicle.getIDList():
+            traci.gui.trackVehicle("View #0", "vehicleambulance1")
+            tracked = True
+
+traci.close()
+```

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<viewsettings>
+    <scheme name="Professional Madiwala">
+        <!-- Dark background for clean professional look -->
+        <background backgroundColor="40,45,50" showGrid="0"/>
+
+        <!-- Edge (road) settings -->
+        <edge
+            laneEdgeMode="0"
+            scaleMode="0"
+            laneShowBorders="1"
+            showLinkDecals="1"
+            showLinkRules="0"
+            showRails="1"
+            showBikeMarkings="1"
+            showSublanes="0">
+            <edgeName show="1" size="40" color="200,200,200,180"/>
+            <streetName show="1" size="55" color="255,255,255,200"/>
+            <internalEdgeName show="0"/>
+            <cwaEdgeName show="0"/>
+        </edge>
+
+        <!-- Junction settings -->
+        <junction
+            junctionMode="0"
+            drawShape="1"
+            drawCrossingsAndWalkingareas="1">
+            <junctionName show="0" size="50" color="255,200,0,200"/>
+            <internalJunctionName show="0"/>
+            <tlsPhaseIndex show="0"/>
+            <tlsPhaseName show="0"/>
+        </junction>
+
+        <!-- Vehicle rendering -->
+        <vehicles
+            vehicleMode="0"
+            vehicleQuality="2"
+            vehicle_minSize="1.0"
+            vehicle_exaggeration="1"
+            showBlinker="1"
+            drawMinGap="0"
+            showBTRange="0"
+            showRouteIndex="0"
+            scaleLength="1">
+            <vehicleName show="0"/>
+            <vehicleValue show="0"/>
+            <vehicleScaleValue show="0"/>
+            <vehicleText show="0"/>
+        </vehicles>
+
+        <!-- Person rendering -->
+        <persons
+            personMode="0"
+            personQuality="2"
+            person_minSize="0.5"
+            person_exaggeration="1">
+        </persons>
+
+        <!-- POI settings -->
+        <pois
+            poiDetail="32"
+            poi_minSize="0"
+            poi_exaggeration="3">
+            <poiName show="1" size="40" color="255,255,255,220"/>
+            <poiType show="0"/>
+            <poiText show="0"/>
+        </pois>
+
+        <!-- Polygon settings - show buildings with names -->
+        <polys
+            polyDetail="32"
+            poly_minSize="0"
+            poly_exaggeration="1">
+            <polyName show="1" size="40" color="255,255,255,200"/>
+            <polyType show="0"/>
+        </polys>
+
+    </scheme>
+
+    <!-- Initial viewport centered on Madiwala Junction area -->
+    <viewport zoom="500" x="0" y="0"/>
+
+    <delay value="80"/>
+
+</viewsettings>

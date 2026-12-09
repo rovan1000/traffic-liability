@@ -1,0 +1,15 @@
+<routes>
+  <vType id="ambulance"
+         accel="4.5" decel="6.0" sigma="0"
+         length="6.5" width="2.2"
+         maxSpeed="28"
+         guiShape="emergency"
+         color="255,0,0"
+         vClass="passenger"/>
+
+  <trip id="ambulance1"
+        type="ambulance"
+        depart="100"
+        from="191193144#0"
+        to="1110164312#0"/>
+</routes>

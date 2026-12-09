@@ -1,0 +1,19 @@
+<configuration>
+
+    <input>
+        <net-file value="madiwala.net.xml"/>
+        <route-files value="traffic_routed.rou.xml, emergency.rou.xml"/>
+        <additional-files value="vehicle_types.add.xml,buildings.poly.xml"/>
+    </input>
+
+    <gui_only>
+        <gui-settings-file value="madiwala.view.xml"/>
+    </gui_only>
+
+    <time>
+        <begin value="0"/>
+        <end value="1500"/>
+        <step-length value="0.1"/>
+    </time>
+
+</configuration>

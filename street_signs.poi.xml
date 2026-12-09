@@ -1,0 +1,430 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!-- generated on 2026-03-03T19:51:31.262853+05:30 by Eclipse SUMO netconvert 1.26.0
+<netconvertConfiguration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/netconvertConfiguration.xsd">
+
+    <input>
+        <osm-files value="map.osm"/>
+    </input>
+
+    <output>
+        <output-file value="madiwala.net.xml"/>
+        <output.street-names value="true"/>
+        <output.original-names value="true"/>
+        <street-sign-output value="street_signs.poi.xml"/>
+    </output>
+
+    <projection>
+        <proj.utm value="true"/>
+    </projection>
+
+    <processing>
+        <geometry.remove value="true"/>
+    </processing>
+
+    <tls_building>
+        <tls.guess value="true"/>
+    </tls_building>
+
+    <junctions>
+        <junctions.join value="true"/>
+    </junctions>
+
+</netconvertConfiguration>
+-->
+
+<additional xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="http://sumo.dlr.de/xsd/additional_file.xsd">
+    <poi id="-1055574129#1.0.00" type="priority" color="yellow" x="1240.77" y="985.29" angle="67.75"/>
+    <poi id="-1070509558.65.76" type="right before left" color="255,153,0" x="1348.29" y="942.98" angle="13.69"/>
+    <poi id="-1102829152.88.71" type="yield" color="red" x="1186.30" y="838.89" angle="111.54"/>
+    <poi id="-1102829153#1.0.00" type="priority" color="yellow" x="1292.81" y="844.74" angle="245.07"/>
+    <poi id="-1102829154.22.92" type="priority" color="yellow" x="1127.58" y="711.40" angle="187.11"/>
+    <poi id="-1102829156#0.163.64" type="right before left" color="255,153,0" x="1429.36" y="436.55" angle="105.07"/>
+    <poi id="-1102829156#1.68.30" type="right before left" color="255,153,0" x="1261.20" y="432.59" angle="87.68"/>
+    <poi id="-1102829157#0.12.75" type="right before left" color="255,153,0" x="1270.75" y="430.14" angle="355.73"/>
+    <poi id="-1102829157#1.17.75" type="right before left" color="255,153,0" x="1272.63" y="405.05" angle="355.72"/>
+    <poi id="-1102829157#2.20.28" type="right before left" color="255,153,0" x="1262.11" y="377.29" angle="87.65"/>
+    <poi id="-1102829158#0.164.63" type="right before left" color="255,153,0" x="1272.70" y="417.26" angle="268.98"/>
+    <poi id="-1102829163#1.159.09" type="yield" color="red" x="1762.18" y="546.35" angle="19.78"/>
+    <poi id="-1102829164#0.41.98" type="right before left" color="255,153,0" x="1712.39" y="618.77" angle="288.00"/>
+    <poi id="-1102829164#1.84.70" type="right before left" color="255,153,0" x="1764.11" y="601.96" angle="288.00"/>
+    <poi id="-1102829166.62.54" type="right before left" color="255,153,0" x="1756.31" y="613.14" angle="217.42"/>
+    <poi id="-1102829168#0.46.04" type="right before left" color="255,153,0" x="1731.85" y="748.78" angle="110.57"/>
+    <poi id="-1102829168#1.21.13" type="right before left" color="255,153,0" x="1701.59" y="787.20" angle="195.26"/>
+    <poi id="-1102829168#2.96.01" type="right before left" color="255,153,0" x="1714.08" y="824.28" angle="202.90"/>
+    <poi id="-1102829169.65.24" type="right before left" color="255,153,0" x="1704.37" y="809.26" angle="112.53"/>
+    <poi id="-1102829170.54.60" type="right before left" color="255,153,0" x="1553.62" y="1011.59" angle="55.51"/>
+    <poi id="-1104083116.65.29" type="right before left" color="255,153,0" x="1694.98" y="776.57" angle="108.88"/>
+    <poi id="-1160859555.135.58" type="yield" color="red" x="1352.87" y="799.50" angle="283.22"/>
+    <poi id="-1183676623#1.5.06" type="right before left" color="255,153,0" x="1018.03" y="840.65" angle="12.30"/>
+    <poi id="-1183677529.35.47" type="yield" color="red" x="1210.00" y="883.22" angle="110.11"/>
+    <poi id="-1184119031.66.84" type="right before left" color="255,153,0" x="1438.35" y="451.55" angle="205.46"/>
+    <poi id="-1184122705#1.59.04" type="right before left" color="255,153,0" x="1033.97" y="755.05" angle="6.43"/>
+    <poi id="-1184122705#2.65.56" type="right before left" color="255,153,0" x="1025.72" y="681.58" angle="6.25"/>
+    <poi id="-1184375556.44.04" type="yield" color="red" x="1179.01" y="300.57" angle="4.93"/>
+    <poi id="-1198578409#0.17.80" type="right before left" color="255,153,0" x="1767.32" y="821.12" angle="202.28"/>
+    <poi id="-1198578410#1.1.87" type="right before left" color="255,153,0" x="1735.92" y="710.34" angle="291.61"/>
+    <poi id="-1198874686.82.99" type="right before left" color="255,153,0" x="1746.33" y="968.58" angle="289.34"/>
+    <poi id="-1216705135.57.42" type="yield" color="red" x="1394.86" y="738.98" angle="272.12"/>
+    <poi id="-1227535293.311.00" type="yield" color="red" x="1050.81" y="793.61" angle="7.06"/>
+    <poi id="-1228780036.89.24" type="right before left" color="255,153,0" x="1708.82" y="992.54" angle="191.06"/>
+    <poi id="-1302248806.13.23" type="right before left" color="255,153,0" x="1277.79" y="379.63" angle="320.63"/>
+    <poi id="-1314608511.62.47" type="yield" color="red" x="1385.94" y="500.12" angle="318.40"/>
+    <poi id="-133243807#0.26.86" type="yield" color="red" x="1012.51" y="502.43" angle="1.45"/>
+    <poi id="-133243807#1.76.54" type="priority" color="yellow" x="1011.18" y="458.09" angle="2.58"/>
+    <poi id="-133243807#2.8.63" type="priority" color="yellow" x="1008.22" y="364.16" angle="1.87"/>
+    <poi id="-133243807#3.161.54" type="priority" color="yellow" x="1007.41" y="337.88" angle="1.64"/>
+    <poi id="-1442293797.86.55" type="yield" color="red" x="1086.40" y="321.53" angle="7.01"/>
+    <poi id="-147561877#0.0.60" type="priority" color="yellow" x="1292.45" y="367.27" angle="281.11"/>
+    <poi id="-147561877#1.71.78" type="priority" color="yellow" x="1310.07" y="363.90" angle="280.60"/>
+    <poi id="-147561877#2.71.13" type="priority" color="yellow" x="1397.54" y="348.47" angle="275.28"/>
+    <poi id="-147561888#1.17.20" type="priority" color="yellow" x="1376.82" y="322.00" angle="193.46"/>
+    <poi id="-147575129#0.21.93" type="yield" color="red" x="1497.86" y="366.78" angle="327.25"/>
+    <poi id="-147575129#1.9.49" type="priority" color="yellow" x="1519.24" y="333.55" angle="327.25"/>
+    <poi id="-147575175#0.95.02" type="yield" color="red" x="1557.44" y="341.39" angle="329.24"/>
+    <poi id="-147575175#2.0.00" type="priority" color="yellow" x="1512.88" y="311.37" angle="100.56"/>
+    <poi id="-147575175#3.4.56" type="priority" color="yellow" x="1495.72" y="314.31" angle="99.18"/>
+    <poi id="-147857017#0.49.88" type="right before left" color="255,153,0" x="1972.78" y="974.68" angle="46.64"/>
+    <poi id="-147857017#1.74.03" type="right before left" color="255,153,0" x="1941.51" y="930.51" angle="346.67"/>
+    <poi id="-147857017#2.387.79" type="right before left" color="255,153,0" x="1975.85" y="855.81" angle="289.91"/>
+    <poi id="-147857018#0.0.00" type="right before left" color="255,153,0" x="1777.18" y="845.81" angle="194.52"/>
+    <poi id="-147857020#1.21.39" type="right before left" color="255,153,0" x="1719.84" y="983.70" angle="301.36"/>
+    <poi id="-147857020#2.117.30" type="right before left" color="255,153,0" x="1740.96" y="981.49" angle="199.15"/>
+    <poi id="-147857020#3.23.29" type="right before left" color="255,153,0" x="1820.39" y="1002.16" angle="313.72"/>
+    <poi id="-147857020#4.97.81" type="right before left" color="255,153,0" x="1844.23" y="981.10" angle="294.44"/>
+    <poi id="-148322832.220.17" type="yield" color="red" x="1333.86" y="1035.22" angle="333.32"/>
+    <poi id="-233262620#0.72.29" type="right before left" color="255,153,0" x="1963.72" y="847.09" angle="21.44"/>
+    <poi id="-233262620#1.15.24" type="right before left" color="255,153,0" x="1932.68" y="768.22" angle="21.92"/>
+    <poi id="-233262620#2.170.59" type="right before left" color="255,153,0" x="1922.36" y="742.58" angle="21.93"/>
+    <poi id="-233262620#3.0.51" type="right before left" color="255,153,0" x="1854.02" y="572.83" angle="21.83"/>
+    <poi id="-239438608#0.80.94" type="priority" color="yellow" x="1540.58" y="315.44" angle="280.36"/>
+    <poi id="-239438608#1.53.04" type="yield" color="red" x="1532.02" y="365.29" angle="146.87"/>
+    <poi id="-27932152#2.32.71" type="priority" color="yellow" x="1221.80" y="872.78" angle="21.19"/>
+    <poi id="-27932152#3.7.27" type="priority" color="yellow" x="1203.69" y="826.06" angle="21.17"/>
+    <poi id="-27932152#4.7.71" type="priority" color="yellow" x="1194.65" y="803.02" angle="21.78"/>
+    <poi id="-27932152#5.6.74" type="priority" color="yellow" x="1185.59" y="779.78" angle="20.61"/>
+    <poi id="-27932152#6.11.07" type="priority" color="yellow" x="1176.97" y="757.15" angle="21.17"/>
+    <poi id="-27994538#0.0.00" type="yield" color="red" x="1475.74" y="325.15" angle="247.64"/>
+    <poi id="-27994538#1.12.32" type="priority" color="yellow" x="1490.57" y="333.65" angle="239.41"/>
+    <poi id="-27994538#2.19.64" type="yield" color="red" x="1516.15" y="348.99" angle="238.38"/>
+    <poi id="-27994538#3.28.94" type="priority" color="yellow" x="1547.49" y="368.65" angle="236.66"/>
+    <poi id="-290639790#1.1.34" type="priority" color="yellow" x="1464.28" y="312.12" angle="192.65"/>
+    <poi id="-290639790#2.0.00" type="priority" color="yellow" x="1468.02" y="326.86" angle="195.63"/>
+    <poi id="-290639790#3.9.40" type="priority" color="yellow" x="1471.79" y="340.97" angle="194.67"/>
+    <poi id="-290639790#4.0.00" type="priority" color="yellow" x="1478.90" y="366.84" angle="196.53"/>
+    <poi id="-290639790#6.13.72" type="priority" color="yellow" x="1487.88" y="396.31" angle="198.62"/>
+    <poi id="-290639790#8.0.00" type="priority" color="yellow" x="1499.36" y="430.03" angle="199.31"/>
+    <poi id="-290639790#9.28.88" type="priority" color="yellow" x="1503.57" y="441.74" angle="200.10"/>
+    <poi id="-290639794.175.60" type="right before left" color="255,153,0" x="1016.51" y="598.12" angle="6.52"/>
+    <poi id="-309193884.238.37" type="yield" color="red" x="995.78" y="344.11" angle="91.69"/>
+    <poi id="-309194366#0.0.00" type="yield" color="red" x="1209.14" y="345.74" angle="281.42"/>
+    <poi id="-309194366#1.41.84" type="priority" color="yellow" x="1224.27" y="342.58" angle="282.04"/>
+    <poi id="-309194366#3.69.12" type="priority" color="yellow" x="1304.00" y="328.44" angle="279.51"/>
+    <poi id="-320774370.81.83" type="priority" color="yellow" x="1284.11" y="355.33" angle="20.50"/>
+    <poi id="-320774371.5.88" type="yield" color="red" x="1301.98" y="350.39" angle="9.47"/>
+    <poi id="-320774373#1.15.79" type="priority" color="yellow" x="1209.51" y="382.61" angle="2.81"/>
+    <poi id="-320774373#2.0.48" type="priority" color="yellow" x="1207.69" y="349.33" angle="3.82"/>
+    <poi id="-320774373#3.0.00" type="priority" color="yellow" x="1206.38" y="334.60" angle="6.32"/>
+    <poi id="-320774373#4.3.92" type="priority" color="yellow" x="1205.16" y="318.09" angle="2.88"/>
+    <poi id="-320774376#1.101.14" type="priority" color="yellow" x="1092.65" y="334.14" angle="270.47"/>
+    <poi id="-320774377#1.0.00" type="priority" color="yellow" x="1182.10" y="315.99" angle="270.21"/>
+    <poi id="-320774377#2.0.00" type="priority" color="yellow" x="1197.17" y="315.97" angle="269.90"/>
+    <poi id="-320774378#0.65.81" type="yield" color="red" x="1462.98" y="355.08" angle="102.22"/>
+    <poi id="-320774379.29.17" type="yield" color="red" x="1454.93" y="398.78" angle="284.20"/>
+    <poi id="-389341679.63.68" type="yield" color="red" x="1293.70" y="666.22" angle="4.95"/>
+    <poi id="-389341680.85.26" type="priority" color="yellow" x="1286.25" y="580.61" angle="4.96"/>
+    <poi id="-389341681#1.11.47" type="yield" color="red" x="1356.83" y="724.14" angle="59.39"/>
+    <poi id="-389341681#2.39.49" type="right before left" color="255,153,0" x="1332.52" y="723.46" angle="145.72"/>
+    <poi id="-389341681#3.25.59" type="right before left" color="255,153,0" x="1303.35" y="766.40" angle="146.35"/>
+    <poi id="-389341681#4.1.26" type="right before left" color="255,153,0" x="1282.36" y="798.30" angle="147.82"/>
+    <poi id="-389341682.89.56" type="yield" color="red" x="1228.11" y="717.96" angle="240.04"/>
+    <poi id="-389341683#1.39.50" type="priority" color="yellow" x="1134.39" y="688.97" angle="4.89"/>
+    <poi id="-389341685#0.94.35" type="priority" color="yellow" x="1281.16" y="492.86" angle="276.94"/>
+    <poi id="-389341685#1.100.96" type="priority" color="yellow" x="1381.10" y="510.87" angle="235.40"/>
+    <poi id="-389341685#2.125.22" type="priority" color="yellow" x="1402.49" y="589.84" angle="148.32"/>
+    <poi id="-389341685#3.1.39" type="priority" color="yellow" x="1294.63" y="594.15" angle="64.80"/>
+    <poi id="-389341685#4.388.12" type="yield" color="red" x="1276.12" y="585.23" angle="63.65"/>
+    <poi id="-389344297.146.33" type="right before left" color="255,153,0" x="1925.23" y="774.52" angle="110.49"/>
+    <poi id="-389344299#1.35.52" type="right before left" color="255,153,0" x="1571.92" y="1010.12" angle="10.70"/>
+    <poi id="-389344300.131.19" type="right before left" color="255,153,0" x="1780.41" y="858.26" angle="194.49"/>
+    <poi id="-389344301#0.49.63" type="right before left" color="255,153,0" x="1967.53" y="994.67" angle="176.53"/>
+    <poi id="-389344302#0.234.37" type="right before left" color="255,153,0" x="1858.69" y="584.21" angle="291.66"/>
+    <poi id="-389344302#1.83.28" type="right before left" color="255,153,0" x="2050.91" y="565.81" angle="200.13"/>
+    <poi id="-389344302#2.202.85" type="right before left" color="255,153,0" x="2036.96" y="633.31" angle="110.94"/>
+    <poi id="-389344303#0.0.00" type="right before left" color="255,153,0" x="1560.52" y="1015.55" angle="102.20"/>
+    <poi id="-389344303#1.101.97" type="right before left" color="255,153,0" x="1548.99" y="1018.04" angle="102.20"/>
+    <poi id="-389344303#2.4.05" type="right before left" color="255,153,0" x="1524.70" y="971.75" angle="281.09"/>
+    <poi id="-545601236.64.08" type="priority" color="yellow" x="1443.68" y="413.54" angle="195.40"/>
+    <poi id="-628002009#0.63.50" type="right before left" color="255,153,0" x="1005.22" y="608.59" angle="97.23"/>
+    <poi id="-628002009#1.172.72" type="right before left" color="255,153,0" x="921.42" y="619.28" angle="97.51"/>
+    <poi id="-628002011#1.14.97" type="right before left" color="255,153,0" x="1008.96" y="756.31" angle="231.68"/>
+    <poi id="-628002012.93.09" type="right before left" color="255,153,0" x="940.23" y="633.45" angle="230.00"/>
+    <poi id="-670359562.52.40" type="yield" color="red" x="1173.67" y="790.40" angle="111.82"/>
+    <poi id="-694256466#0.42.50" type="yield" color="red" x="1164.99" y="909.80" angle="160.89"/>
+    <poi id="-694256467.54.12" type="yield" color="red" x="1165.14" y="767.78" angle="111.52"/>
+    <poi id="-694256468.53.82" type="yield" color="red" x="1182.93" y="813.77" angle="112.08"/>
+    <poi id="-694256469#0.6.09" type="yield" color="red" x="1096.47" y="792.33" angle="200.36"/>
+    <poi id="-694256469#1.57.31" type="right before left" color="255,153,0" x="1101.87" y="806.87" angle="200.40"/>
+    <poi id="-694256469#2.43.61" type="right before left" color="255,153,0" x="1102.98" y="858.57" angle="108.60"/>
+    <poi id="-694256470.113.38" type="right before left" color="255,153,0" x="1060.16" y="872.61" angle="30.04"/>
+    <poi id="-695012196#0.105.33" type="right before left" color="255,153,0" x="1798.27" y="837.68" angle="292.43"/>
+    <poi id="-695012196#1.0.00" type="right before left" color="255,153,0" x="1773.44" y="805.31" angle="112.44"/>
+    <poi id="-695012197.48.24" type="priority" color="yellow" x="1333.82" y="538.45" angle="320.51"/>
+    <poi id="-695012198#0.45.75" type="yield" color="red" x="1310.10" y="594.52" angle="339.80"/>
+    <poi id="-695012198#1.77.74" type="yield" color="red" x="1332.01" y="551.93" angle="243.48"/>
+    <poi id="-695012200#0.1.17" type="right before left" color="255,153,0" x="1057.66" y="887.81" angle="205.94"/>
+    <poi id="-695012200#1.21.63" type="right before left" color="255,153,0" x="1062.03" y="899.40" angle="197.14"/>
+    <poi id="-695360585.19.47" type="yield" color="red" x="1121.64" y="1031.86" angle="223.19"/>
+    <poi id="-696062914.46.79" type="yield" color="red" x="1192.83" y="300.50" angle="5.12"/>
+    <poi id="-760115260.0.00" type="yield" color="red" x="1271.42" y="895.61" angle="106.10"/>
+    <poi id="-779571765.55.77" type="right before left" color="255,153,0" x="1349.42" y="714.02" angle="328.99"/>
+    <poi id="-779571766#0.12.28" type="right before left" color="255,153,0" x="1294.60" y="802.28" angle="238.52"/>
+    <poi id="-781283934.173.32" type="priority" color="yellow" x="1133.02" y="647.05" angle="271.95"/>
+    <poi id="-793718841.2.90" type="right before left" color="255,153,0" x="1697.94" y="624.89" angle="296.02"/>
+    <poi id="1031526547#0.0.03" type="priority" color="yellow" x="1414.61" y="688.38" angle="112.91"/>
+    <poi id="1031526547#1.12.88" type="yield" color="red" x="1440.43" y="678.13" angle="110.55"/>
+    <poi id="1031526548.9.10" type="priority" color="yellow" x="1440.38" y="669.24" angle="90.42"/>
+    <poi id="1055574129#1.0.00" type="yield" color="red" x="1234.97" y="992.86" angle="247.68"/>
+    <poi id="1055574130#0.6.60" type="priority" color="yellow" x="1247.38" y="977.97" angle="152.71"/>
+    <poi id="1055574130#1.38.14" type="priority" color="yellow" x="1268.53" y="936.96" angle="152.72"/>
+    <poi id="1070509557#1.89.44" type="right before left" color="255,153,0" x="1423.11" y="861.35" angle="281.30"/>
+    <poi id="1070509557#2.81.79" type="right before left" color="255,153,0" x="1333.88" y="879.16" angle="281.29"/>
+    <poi id="1070509558.63.22" type="right before left" color="255,153,0" x="1325.37" y="887.77" angle="193.69"/>
+    <poi id="1073463806#0.204.53" type="yield" color="red" x="1679.08" y="611.77" angle="108.44"/>
+    <poi id="1073463806#1.7.40" type="yield" color="red" x="1694.68" y="606.19" angle="110.39"/>
+    <poi id="1073463806#3.3.58" type="yield" color="red" x="1830.05" y="555.54" angle="109.49"/>
+    <poi id="1073463806#4.0.00" type="yield" color="red" x="1838.79" y="552.45" angle="109.49"/>
+    <poi id="1073466320#1.164.70" type="yield" color="red" x="1509.72" y="475.44" angle="149.75"/>
+    <poi id="1102829150.125.30" type="right before left" color="255,153,0" x="1109.01" y="866.63" angle="200.03"/>
+    <poi id="1102829152.82.30" type="priority" color="yellow" x="1173.36" y="893.87" angle="20.17"/>
+    <poi id="1102829153#0.79.02" type="priority" color="yellow" x="1286.59" y="831.39" angle="59.33"/>
+    <poi id="1102829153#1.0.00" type="yield" color="red" x="1294.18" y="835.23" angle="65.07"/>
+    <poi id="1102829155.31.58" type="priority" color="yellow" x="1112.32" y="637.79" angle="100.87"/>
+    <poi id="1102829157#0.12.75" type="right before left" color="255,153,0" x="1262.30" y="419.73" angle="175.73"/>
+    <poi id="1102829157#1.17.75" type="right before left" color="255,153,0" x="1264.55" y="389.65" angle="175.72"/>
+    <poi id="1102829158#1.62.51" type="yield" color="red" x="1499.38" y="430.02" angle="104.92"/>
+    <poi id="1102829159.47.47" type="yield" color="red" x="1455.38" y="299.19" angle="104.56"/>
+    <poi id="1102829164#0.41.98" type="right before left" color="255,153,0" x="1746.62" y="597.97" angle="108.00"/>
+    <poi id="1102829164#1.84.70" type="right before left" color="255,153,0" x="1838.96" y="567.97" angle="108.01"/>
+    <poi id="1102829165.98.81" type="right before left" color="255,153,0" x="1738.88" y="712.50" angle="201.38"/>
+    <poi id="1102829168#0.42.20" type="right before left" color="255,153,0" x="1708.89" y="775.30" angle="354.16"/>
+    <poi id="1102829168#1.20.70" type="right before left" color="255,153,0" x="1715.13" y="801.85" angle="15.26"/>
+    <poi id="1102829168#2.90.38" type="right before left" color="255,153,0" x="1776.97" y="845.65" angle="104.99"/>
+    <poi id="1102829170.57.39" type="right before left" color="255,153,0" x="1513.51" y="979.77" angle="189.30"/>
+    <poi id="1110164312#0.78.60" type="priority" color="yellow" x="1542.40" y="643.00" angle="107.97"/>
+    <poi id="1110164312#1.116.90" type="priority" color="yellow" x="1672.16" y="594.37" angle="110.38"/>
+    <poi id="1110164312#2.8.38" type="priority" color="yellow" x="1688.51" y="588.18" angle="110.92"/>
+    <poi id="1110164315#0.167.53" type="priority" color="yellow" x="1893.00" y="514.24" angle="291.91"/>
+    <poi id="1110164315#1.117.69" type="priority" color="yellow" x="1770.80" y="559.92" angle="290.40"/>
+    <poi id="1110164315#3.25.49" type="priority" color="yellow" x="1442.10" y="673.49" angle="274.52"/>
+    <poi id="1148460323#0.64.49" type="priority" color="yellow" x="1374.01" y="731.22" angle="325.73"/>
+    <poi id="1148460323#1.77.82" type="priority" color="yellow" x="1325.36" y="807.20" angle="327.52"/>
+    <poi id="1160859549.47.63" type="right before left" color="255,153,0" x="1007.08" y="848.44" angle="129.65"/>
+    <poi id="1160859554.49.35" type="right before left" color="255,153,0" x="1721.47" y="706.16" angle="111.16"/>
+    <poi id="1161635247.66.31" type="right before left" color="255,153,0" x="1339.57" y="949.34" angle="100.16"/>
+    <poi id="1161635248.11.75" type="yield" color="red" x="1307.11" y="883.34" angle="270.88"/>
+    <poi id="1183676623#0.27.22" type="right before left" color="255,153,0" x="1013.15" y="858.20" angle="196.44"/>
+    <poi id="1183677529.35.47" type="priority" color="yellow" x="1182.67" y="903.02" angle="290.11"/>
+    <poi id="1184119030.166.55" type="right before left" color="255,153,0" x="1270.11" y="446.41" angle="231.16"/>
+    <poi id="1184122705#0.86.89" type="right before left" color="255,153,0" x="1026.67" y="771.13" angle="189.49"/>
+    <poi id="1184122705#1.59.04" type="right before left" color="255,153,0" x="1018.54" y="700.40" angle="186.43"/>
+    <poi id="1184122705#2.65.56" type="right before left" color="255,153,0" x="1009.76" y="620.39" angle="186.25"/>
+    <poi id="1184386043.98.11" type="right before left" color="255,153,0" x="1731.57" y="715.46" angle="202.15"/>
+    <poi id="1184386044.81.74" type="right before left" color="255,153,0" x="1697.79" y="627.55" angle="200.93"/>
+    <poi id="1190753601.90.01" type="right before left" color="255,153,0" x="1406.82" y="935.96" angle="11.65"/>
+    <poi id="1190753602.88.43" type="right before left" color="255,153,0" x="1516.59" y="915.99" angle="12.88"/>
+    <poi id="1198578409#0.17.80" type="right before left" color="255,153,0" x="1781.44" y="831.32" angle="22.28"/>
+    <poi id="1198578409#1.0.00" type="right before left" color="255,153,0" x="1786.00" y="843.14" angle="14.52"/>
+    <poi id="1198578410#1.1.87" type="right before left" color="255,153,0" x="1731.48" y="702.21" angle="111.61"/>
+    <poi id="1198874686.86.42" type="right before left" color="255,153,0" x="1804.99" y="993.76" angle="43.78"/>
+    <poi id="1203128333.36.88" type="right before left" color="255,153,0" x="1516.69" y="837.27" angle="343.80"/>
+    <poi id="1203128334.36.14" type="right before left" color="255,153,0" x="1418.71" y="858.08" angle="314.27"/>
+    <poi id="1216705135.53.46" type="yield" color="red" x="1421.25" y="697.76" angle="162.12"/>
+    <poi id="1220262055.105.77" type="priority" color="yellow" x="1129.07" y="1022.02" angle="307.86"/>
+    <poi id="1227535293.305.37" type="priority" color="yellow" x="1015.12" y="517.55" angle="268.73"/>
+    <poi id="1259003508.0.00" type="yield" color="red" x="1209.90" y="935.06" angle="345.07"/>
+    <poi id="1280066810#0.160.00" type="yield" color="red" x="1889.39" y="505.31" angle="291.56"/>
+    <poi id="1280066810#2.50.98" type="yield" color="red" x="1768.42" y="553.53" angle="291.74"/>
+    <poi id="1302248804.167.36" type="right before left" color="255,153,0" x="1432.75" y="427.00" angle="40.71"/>
+    <poi id="1302248805.12.14" type="yield" color="red" x="1275.83" y="367.51" angle="140.63"/>
+    <poi id="1314994313#1.5.70" type="right before left" color="255,153,0" x="1843.67" y="562.09" angle="30.95"/>
+    <poi id="1314994314#0.5.38" type="priority" color="yellow" x="1843.23" y="558.70" angle="203.52"/>
+    <poi id="1314994314#1.0.00" type="yield" color="red" x="1841.05" y="553.35" angle="201.21"/>
+    <poi id="1318033033.0.00" type="yield" color="red" x="1297.30" y="877.44" angle="181.50"/>
+    <poi id="133243807#0.26.86" type="priority" color="yellow" x="1002.71" y="478.81" angle="181.45"/>
+    <poi id="133243807#1.76.60" type="priority" color="yellow" x="999.64" y="384.90" angle="181.58"/>
+    <poi id="133243807#2.8.63" type="priority" color="yellow" x="998.85" y="358.83" angle="181.87"/>
+    <poi id="1347724466#0.1.14" type="yield" color="red" x="1404.74" y="659.41" angle="333.69"/>
+    <poi id="1347724466#1.66.74" type="priority" color="yellow" x="1365.89" y="725.92" angle="329.06"/>
+    <poi id="1347724467#1.77.70" type="priority" color="yellow" x="1316.33" y="801.36" angle="326.47"/>
+    <poi id="1347724467#2.25.33" type="yield" color="red" x="1296.30" y="833.11" angle="328.08"/>
+    <poi id="1356890583.50.11" type="priority" color="yellow" x="1295.78" y="884.32" angle="159.99"/>
+    <poi id="1370246448#1.0.00" type="yield" color="red" x="1698.07" y="606.23" angle="196.03"/>
+    <poi id="1370246448#2.0.00" type="yield" color="red" x="1695.68" y="598.44" angle="197.90"/>
+    <poi id="1370246449#0.0.00" type="yield" color="red" x="1684.87" y="602.39" angle="21.28"/>
+    <poi id="1370246449#1.0.00" type="priority" color="yellow" x="1687.92" y="609.77" angle="23.82"/>
+    <poi id="1370246449#2.1.43" type="right before left" color="255,153,0" x="1690.11" y="615.33" angle="22.63"/>
+    <poi id="1372636962.0.00" type="priority" color="yellow" x="1405.74" y="667.70" angle="274.37"/>
+    <poi id="1372636963.0.00" type="priority" color="yellow" x="1403.10" y="668.08" angle="228.93"/>
+    <poi id="1392550268#0.21.86" type="priority" color="yellow" x="1216.77" y="936.21" angle="307.89"/>
+    <poi id="1392550268#1.14.90" type="priority" color="yellow" x="1197.68" y="951.08" angle="307.90"/>
+    <poi id="1442271989.30.58" type="yield" color="red" x="1277.13" y="316.21" angle="11.72"/>
+    <poi id="1459499822.0.00" type="priority" color="yellow" x="1415.39" y="670.50" angle="325.72"/>
+    <poi id="1459499823.0.00" type="yield" color="red" x="1417.25" y="666.88" angle="143.68"/>
+    <poi id="1459499824.0.00" type="priority" color="yellow" x="1416.35" y="667.53" angle="64.99"/>
+    <poi id="147561877#0.0.60" type="priority" color="yellow" x="1288.32" y="358.70" angle="101.11"/>
+    <poi id="147561877#1.71.78" type="priority" color="yellow" x="1375.98" y="342.21" angle="100.60"/>
+    <poi id="147561877#2.70.73" type="yield" color="red" x="1462.92" y="327.72" angle="102.40"/>
+    <poi id="147561888#0.313.72" type="priority" color="yellow" x="1380.21" y="299.74" angle="17.29"/>
+    <poi id="147561888#1.17.20" type="yield" color="red" x="1389.07" y="333.67" angle="13.46"/>
+    <poi id="147575129#0.21.93" type="priority" color="yellow" x="1500.37" y="345.88" angle="147.25"/>
+    <poi id="147575129#1.9.49" type="yield" color="red" x="1515.01" y="323.11" angle="147.25"/>
+    <poi id="147575138.129.26" type="yield" color="red" x="1508.37" y="305.65" angle="16.27"/>
+    <poi id="147575145.131.47" type="yield" color="red" x="1534.44" y="300.91" angle="16.59"/>
+    <poi id="147575150.220.75" type="priority" color="yellow" x="997.91" y="508.29" angle="90.49"/>
+    <poi id="147575175#2.0.00" type="priority" color="yellow" x="1516.30" y="320.09" angle="280.56"/>
+    <poi id="147575175#3.4.56" type="yield" color="red" x="1495.65" y="323.64" angle="279.18"/>
+    <poi id="147857017#0.51.38" type="right before left" color="255,153,0" x="1934.82" y="944.76" angle="200.47"/>
+    <poi id="147857017#1.75.08" type="right before left" color="255,153,0" x="1954.57" y="859.45" angle="148.15"/>
+    <poi id="147857017#2.382.23" type="right before left" color="255,153,0" x="2040.30" y="641.93" angle="198.52"/>
+    <poi id="147857018#1.130.36" type="right before left" color="255,153,0" x="1836.31" y="971.94" angle="29.36"/>
+    <poi id="147857020#0.158.28" type="right before left" color="255,153,0" x="1698.10" y="984.37" angle="114.34"/>
+    <poi id="147857020#1.21.39" type="right before left" color="255,153,0" x="1730.76" y="966.27" angle="121.36"/>
+    <poi id="147857020#2.110.31" type="right before left" color="255,153,0" x="1805.08" y="1005.01" angle="141.01"/>
+    <poi id="147857020#3.22.87" type="right before left" color="255,153,0" x="1828.05" y="982.00" angle="141.23"/>
+    <poi id="147857020#4.97.81" type="right before left" color="255,153,0" x="1926.74" y="933.49" angle="114.44"/>
+    <poi id="148322832.229.93" type="yield" color="red" x="1447.00" y="1078.07" angle="8.81"/>
+    <poi id="160334705#0.31.05" type="priority" color="yellow" x="1444.21" y="627.23" angle="149.08"/>
+    <poi id="172853383#1.93.90" type="priority" color="yellow" x="1536.62" y="473.30" angle="328.79"/>
+    <poi id="172853383#2.83.40" type="priority" color="yellow" x="1486.08" y="555.26" angle="328.27"/>
+    <poi id="191193144#0.260.16" type="priority" color="yellow" x="1107.64" y="1019.69" angle="127.49"/>
+    <poi id="191193144#1.104.78" type="priority" color="yellow" x="1200.14" y="947.73" angle="127.89"/>
+    <poi id="233262620#0.72.29" type="right before left" color="255,153,0" x="1929.83" y="785.96" angle="201.44"/>
+    <poi id="233262620#1.15.24" type="right before left" color="255,153,0" x="1919.58" y="760.30" angle="201.92"/>
+    <poi id="233262620#2.170.59" type="right before left" color="255,153,0" x="1851.22" y="590.56" angle="201.93"/>
+    <poi id="233262620#3.0.51" type="right before left" color="255,153,0" x="1846.41" y="578.57" angle="201.83"/>
+    <poi id="239438608#1.53.04" type="yield" color="red" x="1512.37" y="412.22" angle="326.87"/>
+    <poi id="239438926.9.49" type="yield" color="red" x="1423.12" y="658.87" angle="326.63"/>
+    <poi id="239583837.117.41" type="priority" color="yellow" x="1676.84" y="606.70" angle="108.97"/>
+    <poi id="27931980#0.94.94" type="priority" color="yellow" x="1450.05" y="1102.42" angle="242.62"/>
+    <poi id="27931980#1.117.32" type="priority" color="yellow" x="1333.77" y="1042.18" angle="242.61"/>
+    <poi id="27931980#2.82.22" type="priority" color="yellow" x="1249.97" y="998.16" angle="242.26"/>
+    <poi id="27931985#0.165.53" type="priority" color="yellow" x="1210.46" y="1047.30" angle="152.86"/>
+    <poi id="27931985#1.39.77" type="yield" color="red" x="1235.97" y="999.64" angle="151.65"/>
+    <poi id="27932070#0.0.00" type="priority" color="yellow" x="1401.05" y="667.28" angle="257.95"/>
+    <poi id="27932070#1.20.31" type="priority" color="yellow" x="1375.59" y="666.57" angle="269.40"/>
+    <poi id="27932070#2.66.47" type="priority" color="yellow" x="1297.58" y="674.05" angle="288.36"/>
+    <poi id="27932070#3.0.00" type="priority" color="yellow" x="1288.54" y="677.81" angle="302.59"/>
+    <poi id="27932070#4.53.21" type="priority" color="yellow" x="1233.37" y="708.07" angle="298.39"/>
+    <poi id="27932070#5.52.01" type="priority" color="yellow" x="1176.09" y="739.03" angle="298.39"/>
+    <poi id="27932152#1.18.13" type="priority" color="yellow" x="1220.60" y="895.13" angle="201.19"/>
+    <poi id="27932152#2.32.71" type="priority" color="yellow" x="1202.48" y="848.40" angle="201.19"/>
+    <poi id="27932152#3.7.27" type="priority" color="yellow" x="1193.57" y="825.40" angle="201.17"/>
+    <poi id="27932152#4.7.71" type="priority" color="yellow" x="1184.36" y="802.06" angle="201.78"/>
+    <poi id="27932152#5.6.74" type="priority" color="yellow" x="1175.66" y="779.51" angle="200.61"/>
+    <poi id="27932152#6.11.07" type="yield" color="red" x="1165.48" y="752.94" angle="201.17"/>
+    <poi id="27994538#0.0.00" type="priority" color="yellow" x="1479.06" y="316.57" angle="67.64"/>
+    <poi id="27994538#1.12.32" type="yield" color="red" x="1503.27" y="330.48" angle="59.41"/>
+    <poi id="27994538#2.19.64" type="priority" color="yellow" x="1535.14" y="349.88" angle="58.38"/>
+    <poi id="290639790#0.305.98" type="priority" color="yellow" x="1468.16" y="289.36" angle="14.90"/>
+    <poi id="290639790#1.1.34" type="priority" color="yellow" x="1472.89" y="308.48" angle="12.65"/>
+    <poi id="290639790#2.0.00" type="priority" color="yellow" x="1476.83" y="324.19" angle="15.63"/>
+    <poi id="290639790#3.9.40" type="priority" color="yellow" x="1482.31" y="344.83" angle="14.67"/>
+    <poi id="290639790#4.0.00" type="priority" color="yellow" x="1486.87" y="361.37" angle="16.53"/>
+    <poi id="290639790#6.13.72" type="priority" color="yellow" x="1500.02" y="403.53" angle="18.62"/>
+    <poi id="290639790#8.0.00" type="priority" color="yellow" x="1507.29" y="424.82" angle="19.31"/>
+    <poi id="290639790#9.28.88" type="yield" color="red" x="1521.11" y="462.88" angle="20.10"/>
+    <poi id="309193885.158.40" type="yield" color="red" x="996.58" y="464.10" angle="90.93"/>
+    <poi id="309193889.63.88" type="yield" color="red" x="993.62" y="370.20" angle="91.57"/>
+    <poi id="309194366#0.0.00" type="priority" color="yellow" x="1207.13" y="336.76" angle="101.42"/>
+    <poi id="309194366#1.44.18" type="priority" color="yellow" x="1262.63" y="324.99" angle="102.04"/>
+    <poi id="309194366#3.69.12" type="yield" color="red" x="1367.69" y="308.45" angle="99.51"/>
+    <poi id="320774370.82.93" type="yield" color="red" x="1210.87" y="352.12" angle="189.93"/>
+    <poi id="320774371.5.88" type="yield" color="red" x="1292.43" y="349.06" angle="189.47"/>
+    <poi id="320774372.138.80" type="priority" color="yellow" x="1201.21" y="400.46" angle="183.16"/>
+    <poi id="320774373#1.15.79" type="priority" color="yellow" x="1199.69" y="370.29" angle="182.81"/>
+    <poi id="320774373#2.0.48" type="priority" color="yellow" x="1198.67" y="352.46" angle="183.82"/>
+    <poi id="320774373#3.0.00" type="priority" color="yellow" x="1197.26" y="335.81" angle="186.32"/>
+    <poi id="320774374.112.41" type="yield" color="red" x="1195.06" y="388.58" angle="89.97"/>
+    <poi id="320774375.116.53" type="yield" color="red" x="1193.37" y="355.45" angle="90.17"/>
+    <poi id="320774376#0.0.00" type="priority" color="yellow" x="1075.75" y="325.08" angle="90.47"/>
+    <poi id="320774376#1.101.14" type="yield" color="red" x="1190.71" y="324.13" angle="90.47"/>
+    <poi id="320774377#0.75.24" type="priority" color="yellow" x="1164.84" y="306.81" angle="90.01"/>
+    <poi id="320774377#1.0.00" type="priority" color="yellow" x="1181.87" y="306.79" angle="90.21"/>
+    <poi id="320774378#1.57.91" type="yield" color="red" x="1490.65" y="412.21" angle="103.32"/>
+    <poi id="320774379.29.17" type="yield" color="red" x="1478.05" y="383.44" angle="104.20"/>
+    <poi id="328835371#0.73.39" type="priority" color="yellow" x="1330.21" y="798.94" angle="151.13"/>
+    <poi id="328835371#1.59.22" type="priority" color="yellow" x="1370.58" y="735.94" angle="147.88"/>
+    <poi id="363621124.20.72" type="priority" color="yellow" x="1286.86" y="873.65" angle="150.20"/>
+    <poi id="389341679.63.68" type="priority" color="yellow" x="1279.27" y="606.56" angle="184.98"/>
+    <poi id="389341680.85.26" type="yield" color="red" x="1269.97" y="499.45" angle="184.96"/>
+    <poi id="389341681#1.11.47" type="right before left" color="255,153,0" x="1344.85" y="727.74" angle="239.39"/>
+    <poi id="389341681#2.39.49" type="right before left" color="255,153,0" x="1319.57" y="758.79" angle="325.72"/>
+    <poi id="389341681#3.25.59" type="right before left" color="255,153,0" x="1298.49" y="790.31" angle="326.35"/>
+    <poi id="389341682.89.29" type="right before left" color="255,153,0" x="1307.41" y="754.55" angle="58.86"/>
+    <poi id="389341683#0.43.94" type="yield" color="red" x="1115.16" y="704.61" angle="125.31"/>
+    <poi id="389341683#1.39.48" type="yield" color="red" x="1121.85" y="653.45" angle="185.34"/>
+    <poi id="389341683#2.178.89" type="yield" color="red" x="1286.08" y="664.53" angle="4.46"/>
+    <poi id="389341685#0.97.59" type="priority" color="yellow" x="1370.76" y="488.95" angle="43.27"/>
+    <poi id="389341685#1.107.04" type="priority" color="yellow" x="1422.46" y="574.99" angle="328.31"/>
+    <poi id="389341685#2.130.94" type="priority" color="yellow" x="1314.03" y="613.46" angle="244.77"/>
+    <poi id="389341685#3.1.39" type="yield" color="red" x="1292.17" y="603.16" angle="244.80"/>
+    <poi id="389341685#4.398.48" type="priority" color="yellow" x="1255.69" y="479.09" angle="54.37"/>
+    <poi id="389344297.159.08" type="right before left" color="255,153,0" x="1900.94" y="754.25" angle="110.96"/>
+    <poi id="389344298#0.146.52" type="yield" color="red" x="1884.51" y="501.37" angle="20.68"/>
+    <poi id="389344299#0.62.46" type="right before left" color="255,153,0" x="1565.73" y="1026.96" angle="190.69"/>
+    <poi id="389344301#1.42.62" type="right before left" color="255,153,0" x="1977.37" y="986.04" angle="266.55"/>
+    <poi id="389344302#0.240.92" type="right before left" color="255,153,0" x="2053.13" y="545.23" angle="20.27"/>
+    <poi id="389344302#1.88.81" type="right before left" color="255,153,0" x="2056.83" y="636.36" angle="287.59"/>
+    <poi id="389344302#2.215.79" type="right before left" color="255,153,0" x="2033.37" y="562.21" angle="109.72"/>
+    <poi id="389344303#0.0.00" type="right before left" color="255,153,0" x="1565.10" y="1023.97" angle="282.20"/>
+    <poi id="389344303#1.113.57" type="right before left" color="255,153,0" x="1497.08" y="968.08" angle="101.95"/>
+    <poi id="390038818#0.64.85" type="priority" color="yellow" x="1106.45" y="783.32" angle="301.74"/>
+    <poi id="390038818#1.41.85" type="priority" color="yellow" x="1058.17" y="808.45" angle="296.84"/>
+    <poi id="545601235.58.80" type="priority" color="yellow" x="1446.14" y="388.76" angle="17.42"/>
+    <poi id="558769477#0.0.00" type="priority" color="yellow" x="1304.73" y="841.93" angle="332.13"/>
+    <poi id="558769477#2.0.00" type="priority" color="yellow" x="1283.67" y="881.71" angle="328.21"/>
+    <poi id="558769486#1.226.00" type="priority" color="yellow" x="1224.20" y="990.47" angle="151.45"/>
+    <poi id="558769486#3.20.35" type="priority" color="yellow" x="1267.15" y="909.20" angle="152.19"/>
+    <poi id="559650169#0.7.61" type="priority" color="yellow" x="1692.34" y="599.46" angle="110.06"/>
+    <poi id="559650169#1.134.88" type="priority" color="yellow" x="1827.77" y="549.30" angle="110.33"/>
+    <poi id="559650169#2.0.00" type="priority" color="yellow" x="1836.39" y="546.11" angle="110.36"/>
+    <poi id="559650170#1.80.62" type="right before left" color="255,153,0" x="1725.73" y="701.08" angle="22.56"/>
+    <poi id="559650170#2.31.04" type="right before left" color="255,153,0" x="1742.45" y="741.33" angle="22.55"/>
+    <poi id="559650170#3.54.88" type="right before left" color="255,153,0" x="1768.25" y="803.46" angle="22.56"/>
+    <poi id="609460158.228.07" type="yield" color="red" x="1228.42" y="1002.36" angle="150.75"/>
+    <poi id="628002009#0.63.50" type="right before left" color="255,153,0" x="946.35" y="625.34" angle="277.23"/>
+    <poi id="628002011#0.34.38" type="right before left" color="255,153,0" x="1002.67" y="739.53" angle="51.23"/>
+    <poi id="628002011#1.14.97" type="right before left" color="255,153,0" x="1024.06" y="756.51" angle="51.68"/>
+    <poi id="628002012.92.97" type="right before left" color="255,153,0" x="1015.85" y="683.10" angle="52.13"/>
+    <poi id="628002015.59.72" type="right before left" color="255,153,0" x="997.22" y="751.20" angle="140.64"/>
+    <poi id="638928399#1.4.49" type="yield" color="red" x="1408.42" y="678.93" angle="143.77"/>
+    <poi id="694256466#0.40.97" type="yield" color="red" x="1189.04" y="944.40" angle="24.59"/>
+    <poi id="694256469#0.6.09" type="right before left" color="255,153,0" x="1106.17" y="792.02" angle="20.36"/>
+    <poi id="694256469#1.64.04" type="right before left" color="255,153,0" x="1126.55" y="860.63" angle="287.51"/>
+    <poi id="694256469#2.43.61" type="right before left" color="255,153,0" x="1067.42" y="880.24" angle="288.60"/>
+    <poi id="694256469#3.120.26" type="right before left" color="255,153,0" x="1089.43" y="802.54" angle="114.99"/>
+    <poi id="694991480.0.00" type="priority" color="yellow" x="1415.80" y="670.59" angle="248.35"/>
+    <poi id="695012196#0.94.62" type="right before left" color="255,153,0" x="1784.09" y="810.86" angle="292.46"/>
+    <poi id="695012196#1.0.00" type="right before left" color="255,153,0" x="1778.36" y="813.23" angle="292.44"/>
+    <poi id="695012197.49.81" type="yield" color="red" x="1363.61" y="503.62" angle="112.93"/>
+    <poi id="695012198#0.45.75" type="priority" color="yellow" x="1316.23" y="551.22" angle="159.80"/>
+    <poi id="695012198#1.77.74" type="yield" color="red" x="1403.00" y="577.07" angle="63.48"/>
+    <poi id="695012199.132.86" type="right before left" color="255,153,0" x="1079.82" y="891.65" angle="280.11"/>
+    <poi id="695012200#0.1.17" type="right before left" color="255,153,0" x="1065.14" y="882.14" angle="25.94"/>
+    <poi id="779571765.53.79" type="yield" color="red" x="1363.38" y="667.98" angle="181.52"/>
+    <poi id="779571766#0.12.32" type="yield" color="red" x="1307.35" y="799.30" angle="58.53"/>
+    <poi id="781192766.0.00" type="yield" color="red" x="1456.00" y="632.04" angle="241.96"/>
+    <poi id="781192769#2.14.03" type="yield" color="red" x="1194.69" y="947.25" angle="308.87"/>
+    <poi id="781192770.0.00" type="yield" color="red" x="1255.00" y="979.14" angle="241.71"/>
+    <poi id="781192773#0.49.37" type="right before left" color="255,153,0" x="1398.00" y="937.87" angle="101.45"/>
+    <poi id="781192773#1.21.75" type="priority" color="yellow" x="1428.26" y="931.75" angle="101.42"/>
+    <poi id="781192773#2.2.26" type="priority" color="yellow" x="1439.66" y="929.61" angle="99.75"/>
+    <poi id="781192773#3.59.92" type="right before left" color="255,153,0" x="1507.77" y="917.87" angle="99.79"/>
+    <poi id="781192773#4.34.59" type="priority" color="yellow" x="1550.52" y="908.70" angle="102.48"/>
+    <poi id="781192773#5.0.00" type="priority" color="yellow" x="1559.62" y="906.72" angle="100.04"/>
+    <poi id="781192773#6.190.80" type="right before left" color="255,153,0" x="1517.30" y="842.53" angle="281.28"/>
+    <poi id="793718841.2.90" type="right before left" color="255,153,0" x="1693.82" y="616.67" angle="116.02"/>
+    <poi id="793718842#0.80.79" type="right before left" color="255,153,0" x="1705.33" y="625.54" angle="201.07"/>
+    <poi id="793718842#1.0.00" type="priority" color="yellow" x="1700.60" y="612.97" angle="199.76"/>
+</additional>
